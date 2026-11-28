@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T14:58:38+00:00",
+  "updatedAt": "2026-11-28T14:07:55+00:00",
   "status": "auto-scraped-candidates",
   "note": "Automated public-page extraction. Candidate asking prices only; not verified transactions. Check source listing and freshness before relying on any price.",
   "sources": [
@@ -12,13 +12,13 @@
   "records": [
     {
       "number": "09121042223",
-      "price": 135.0,
+      "price": 169.0,
       "status": "صفر",
       "kind": "listing",
       "source": "پیشخوان ۹۱۲ / پیشخوان ۹۱۲ کدها",
       "url": "https://pishkhan912.com/numbers",
-      "date": "2026-11-27T14:58:38+00:00",
-      "observedAt": "2026-11-27T14:58:38+00:00",
+      "date": "2026-11-28T14:07:55+00:00",
+      "observedAt": "2026-11-28T14:07:55+00:00",
       "sourceListingAge": "زمان انتشار از صفحه منبع به‌طور قابل اتکا استخراج نشده",
       "alsoSeenAt": [
         "پیشخوان ۹۱۲",
@@ -32,8 +32,8 @@
       "kind": "listing",
       "source": "پیشخوان ۹۱۲ / پیشخوان ۹۱۲ کدها",
       "url": "https://pishkhan912.com/numbers",
-      "date": "2026-11-27T14:58:38+00:00",
-      "observedAt": "2026-11-27T14:58:38+00:00",
+      "date": "2026-11-28T14:07:55+00:00",
+      "observedAt": "2026-11-28T14:07:55+00:00",
       "sourceListingAge": "زمان انتشار از صفحه منبع به‌طور قابل اتکا استخراج نشده",
       "alsoSeenAt": [
         "پیشخوان ۹۱۲",
