@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T20:48:09+00:00",
+  "updatedAt": "2026-12-11T21:54:25+00:00",
   "status": "auto-scraped-candidates",
   "note": "Automated public-page extraction. Candidate asking prices only; not verified transactions. Check source listing and freshness before relying on any price.",
   "sources": [
@@ -8,7 +8,9 @@
     "https://pishkhan912.com/simcards/codes",
     "https://simkala.com/"
   ],
-  "errors": [],
+  "errors": [
+    "https://simkala.com/: ReadTimeout: HTTPSConnectionPool(host='simkala.com', port=443): Read timed out. (read timeout=25)"
+  ],
   "records": [
     {
       "number": "09121965886",
@@ -17,8 +19,8 @@
       "kind": "listing",
       "source": "پیشخوان ۹۱۲ / پیشخوان ۹۱۲ کدها",
       "url": "https://pishkhan912.com/numbers",
-      "date": "2026-12-10T20:48:09+00:00",
-      "observedAt": "2026-12-10T20:48:09+00:00",
+      "date": "2026-12-11T21:54:25+00:00",
+      "observedAt": "2026-12-11T21:54:25+00:00",
       "sourceListingAge": "زمان انتشار از صفحه منبع به‌طور قابل اتکا استخراج نشده",
       "alsoSeenAt": [
         "پیشخوان ۹۱۲",
@@ -32,8 +34,8 @@
       "kind": "listing",
       "source": "پیشخوان ۹۱۲ / پیشخوان ۹۱۲ کدها",
       "url": "https://pishkhan912.com/numbers",
-      "date": "2026-12-10T20:48:09+00:00",
-      "observedAt": "2026-12-10T20:48:09+00:00",
+      "date": "2026-12-11T21:54:25+00:00",
+      "observedAt": "2026-12-11T21:54:25+00:00",
       "sourceListingAge": "زمان انتشار از صفحه منبع به‌طور قابل اتکا استخراج نشده",
       "alsoSeenAt": [
         "پیشخوان ۹۱۲",
@@ -47,8 +49,8 @@
       "kind": "listing",
       "source": "پیشخوان ۹۱۲ / پیشخوان ۹۱۲ کدها",
       "url": "https://pishkhan912.com/numbers",
-      "date": "2026-12-10T20:48:09+00:00",
-      "observedAt": "2026-12-10T20:48:09+00:00",
+      "date": "2026-12-11T21:54:25+00:00",
+      "observedAt": "2026-12-11T21:54:25+00:00",
       "sourceListingAge": "زمان انتشار از صفحه منبع به‌طور قابل اتکا استخراج نشده",
       "alsoSeenAt": [
         "پیشخوان ۹۱۲",
