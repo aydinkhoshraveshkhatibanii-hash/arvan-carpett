@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T11:14:16+00:00",
+  "updatedAt": "2026-12-19T10:42:44+00:00",
   "status": "auto-scraped-candidates",
   "note": "Automated public-page extraction. Candidate asking prices only; not verified transactions. Check source listing and freshness before relying on any price.",
   "sources": [
@@ -11,14 +11,14 @@
   "errors": [],
   "records": [
     {
-      "number": "09123092292",
-      "price": 400.0,
+      "number": "09123127162",
+      "price": 320.0,
       "status": "کارکرده",
       "kind": "listing",
       "source": "پیشخوان ۹۱۲ / پیشخوان ۹۱۲ کدها",
       "url": "https://pishkhan912.com/numbers",
-      "date": "2026-12-18T11:14:16+00:00",
-      "observedAt": "2026-12-18T11:14:16+00:00",
+      "date": "2026-12-19T10:42:44+00:00",
+      "observedAt": "2026-12-19T10:42:44+00:00",
       "sourceListingAge": "زمان انتشار از صفحه منبع به‌طور قابل اتکا استخراج نشده",
       "alsoSeenAt": [
         "پیشخوان ۹۱۲",
@@ -26,14 +26,29 @@
       ]
     },
     {
-      "number": "09127914001",
-      "price": 300.0,
+      "number": "09125861840",
+      "price": 185.0,
       "status": "کارکرده",
       "kind": "listing",
       "source": "پیشخوان ۹۱۲ / پیشخوان ۹۱۲ کدها",
       "url": "https://pishkhan912.com/numbers",
-      "date": "2026-12-18T11:14:16+00:00",
-      "observedAt": "2026-12-18T11:14:16+00:00",
+      "date": "2026-12-19T10:42:44+00:00",
+      "observedAt": "2026-12-19T10:42:44+00:00",
+      "sourceListingAge": "زمان انتشار از صفحه منبع به‌طور قابل اتکا استخراج نشده",
+      "alsoSeenAt": [
+        "پیشخوان ۹۱۲",
+        "پیشخوان ۹۱۲ کدها"
+      ]
+    },
+    {
+      "number": "09128944095",
+      "price": 145.0,
+      "status": "کارکرده",
+      "kind": "listing",
+      "source": "پیشخوان ۹۱۲ / پیشخوان ۹۱۲ کدها",
+      "url": "https://pishkhan912.com/numbers",
+      "date": "2026-12-19T10:42:44+00:00",
+      "observedAt": "2026-12-19T10:42:44+00:00",
       "sourceListingAge": "زمان انتشار از صفحه منبع به‌طور قابل اتکا استخراج نشده",
       "alsoSeenAt": [
         "پیشخوان ۹۱۲",
